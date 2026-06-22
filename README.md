@@ -7,26 +7,24 @@
 -->
 
 <!-- =========================================== -->
-<!--  القسم البطولي (HERO) - فيديو الخلفية + الاسم  -->
+<!--  القسم البطولي (HERO) - صورة الخلفية + الاسم  -->
 <!-- =========================================== -->
 
 <p align="center">
-  <!-- ⬇️ هذا هو رابط الجيف الذي طلبته (الحصان يجري بمنظور أول) ⬇️ -->
-  <iframe src="https://tenor.com/embed/riding-the-horse-gawain-dev-patel-the-green-knight-horseback-riding-gif-22995266" 
-          width="100%" 
-          height="380" 
-          style="border-radius: 18px; border: 2px solid #00D4FF; object-fit: cover;" 
-          frameBorder="0" 
-          allowFullScreen>
-  </iframe>
+  <!-- ⬇️ رابط الصورة المباشر للفارس العربي (من Tenor) ⬇️ -->
+  <img src="https://media.tenor.com/0KemXyTz0Z4AAAAC/horse-running.gif" 
+       width="100%" 
+       height="400" 
+       style="border-radius: 18px; border: 2px solid #00D4FF; object-fit: cover;" 
+       alt="Arab Horseman Galloping" />
 </p>
 
-<!-- اسمك يظهر فوق الفيديو بخلفية شفافة وظل قوي -->
-<h1 align="center" style="font-size: 62px; font-weight: 900; margin-top: -120px; color: #FFFFFF; text-shadow: 0 0 40px #000000, 0 0 20px #000000, 0 0 10px #00D4FF;">
+<!-- اسمك يظهر فوق الصورة بخلفية شفافة وظل قوي -->
+<h1 align="center" style="font-size: 64px; font-weight: 900; margin-top: -130px; color: #FFFFFF; text-shadow: 0 0 40px #000000, 0 0 20px #000000, 0 0 15px #00D4FF; letter-spacing: 2px;">
   MOHAMED SHAABAN
 </h1>
 
-<p align="center" style="font-size: 24px; font-weight: 600; margin-top: -15px; color: #00D4FF; text-shadow: 0 0 20px #000000;">
+<p align="center" style="font-size: 24px; font-weight: 600; margin-top: -15px; color: #00D4FF; text-shadow: 0 0 20px #000000; letter-spacing: 1px;">
   Security-First Full-Stack Engineer
 </p>
 
@@ -322,10 +320,10 @@
 <!-- 
 ==========================================================
   🔧 تعليمات التخصيص النهائية:
-  1. تم إدراج رابط Tenor الخاص بالحصان مباشرة، لا حاجة لتغييره.
+  1. الرابط المستخدم للصورة هو رابط مباشر من Tenor يعمل على GitHub.
   2. استبدل "RADAHN-X" باسم مستخدم GitHub الفعلي في روابط الإحصائيات.
   3. تأكد من صحة روابط LinkedIn والبريد الإلكتروني.
-  4. يمكنك تغيير لون الإطارات (#00D4FF) إلى أي لون تفضله.
-  5. تم حذف قسم "المشاريع" بالكامل واستبداله بـ "الإنجازات".
+  4. تم حذف قسم "المشاريع" بالكامل واستبداله بـ "الإنجازات" كما طلبت.
+  5. جميع الأقسام مكتوبة باللغة الإنجليزية.
 ==========================================================
 -->
