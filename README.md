@@ -1,50 +1,64 @@
 <!-- 
 =========================================================
-    🔥 MOHAMED SHAABAN — Premium GitHub Profile 🔥
-    تصميم عصري جريء لمهندس برمجيات متخصص في الأمن و DevOps
+    🏇 MOHAMED SHAABAN — Premium GitHub Profile 🏇
+    Design: Cinematic Desert Horseman Theme
+    Style: Modern, Dark, Neon Accents, Recruiter-Optimized
 =========================================================
 -->
 
-<!-- Banner مع خلفية متدرجة وتأثير كتابة -->
+<!-- ===== CINEMATIC HERO SECTION (GIF + OVERLAY) ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Mohamed%20Shaaban&fontSize=50&fontColor=fff&animation=twinkling" width="100%" alt="Banner" />
+  <!-- ⬇️ REPLACE THE URL BELOW WITH YOUR "ARAB HORSEMAN DESERT" GIF ⬇️ -->
+  <img src="https://media.giphy.com/media/3o7abKhE4xC4nY5n3u/giphy.gif" width="100%" height="320" style="border-radius: 16px; object-fit: cover;" />
 </p>
 
-<!-- شريط تعريف + عدّاد الزوار -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=26&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=Security-First+Full-Stack+Engineer;DevOps+%26+Cloud+Architect;Building+Resilient+Systems" alt="Typing" />
+<h1 align="center" style="font-size: 64px; font-weight: 900; color: #F5F5F5; margin-top: -200px; text-shadow: 0 0 30px rgba(0,0,0,0.9), 0 0 15px #00D4FF;">
+  MOHAMED SHAABAN
+</h1>
+
+<p align="center" style="font-size: 28px; font-weight: 600; color: #00D4FF; margin-top: -15px; text-shadow: 0 0 20px #000;">
+  Security-First Full-Stack Engineer
 </p>
 
+<!-- ===== TYPING ANIMATION ===== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RADAHN-X&label=Profile+Views&color=00D4FF&style=for-the-badge" alt="Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=DevOps+%26+Cloud+Architect;Infrastructure+as+Code+Advocate;Building+Resilient+%26+Scalable+Systems" alt="Typing Animation" />
+</p>
+
+<!-- ===== CONNECT & VIEWS ===== -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RADAHN-X&label=PROFILE+VIEWS&color=00D4FF&style=for-the-badge" alt="Views" />
   <a href="https://linkedin.com/in/mohamed-shaaban-mahmoud-hussein-2a31b4289">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:mandoonet@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/RADAHN-X">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-<!-- قسم عني مع صورة متحركة -->
+<!-- ===== ABOUT ME ===== -->
 <table align="center" width="100%">
   <tr>
-    <td width="60%" style="padding: 20px;">
+    <td width="65%" style="padding: 20px;">
       <h2>👨‍💻 About Me</h2>
-      <p style="font-size: 18px; line-height: 1.6;">
-        أنا <strong>مهندس برمجيات شامل</strong> وخريج حديث في تكنولوجيا المعلومات، شغوف ببناء أنظمة <strong>آمنة، قابلة للتوسع، وموثوقة</strong>. أمتلك خبرة عملية في كامل دورة حياة التطوير و DevOps، مع تركيز خاص على البنية التحتية ككود والأتمتة.
+      <p style="font-size: 18px; line-height: 1.7;">
+        I am a <strong>Full-Stack Software Engineer</strong> and recent IT graduate with a relentless passion for 
+        <strong>secure, scalable, and highly available systems</strong>. My expertise spans the entire development 
+        lifecycle—from crafting dynamic frontends to orchestrating Kubernetes clusters in the cloud.
       </p>
-      <ul style="font-size: 16px; list-style-type: '🚀 '; padding-left: 20px;">
-        <li>أؤمن بأن <strong>الأمن ليس منتجاً، بل عملية</strong> مستمرة.</li>
-        <li>أعشق <strong>البنية التحتية ككود (IaC)</strong> وأتمتة كل شيء ممكن.</li>
-        <li>أطمح لأن أكون <strong>مهندس DevOps معتمد</strong> من AWS و Kubernetes.</li>
+      <ul style="font-size: 16px; list-style-type: '⚡ '; padding-left: 20px;">
+        <li>Advocate of <strong>Infrastructure as Code (IaC)</strong> and zero-touch automation.</li>
+        <li>Believer in <strong>security-by-design</strong> and proactive threat monitoring.</li>
+        <li>Aspiring <strong>AWS Certified Solutions Architect</strong> & <strong>CKA</strong>.</li>
+        <li>Based in Egypt — open to global remote & on-site opportunities.</li>
       </ul>
     </td>
-    <td width="40%" align="center">
+    <td width="35%" align="center">
       <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="280" alt="Coding" />
     </td>
   </tr>
@@ -52,8 +66,8 @@
 
 ---
 
-<!-- المهارات على شكل بطاقات أنيقة -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<!-- ===== TECH STACK (MODERN CARDS) ===== -->
+<h2 align="center">🛠️ Technical Arsenal</h2>
 
 <table align="center" width="100%">
   <tr>
@@ -67,7 +81,7 @@
       <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /><br>
       <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" /><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
     </td>
     <td align="center" width="25%"><strong>🗄️ Databases</strong><br><br>
       <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" /><br>
@@ -89,7 +103,7 @@
       <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" /><br>
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
     </td>
-    <td align="center" width="25%"><strong>🛡️ Security & Monitoring</strong><br><br>
+    <td align="center" width="25%"><strong>🛡️ Security & Observability</strong><br><br>
       <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" /><br>
       <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" /><br>
       <img src="https://img.shields.io/badge/Elastic_Search-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" /><br>
@@ -111,69 +125,69 @@
 
 ---
 
-<!-- الخبرات في شكل جدول زمني عصري -->
+<!-- ===== EXPERIENCE TIMELINE (MODERN CARDS) ===== -->
 <h2 align="center">💼 Experience Timeline</h2>
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" style="border: 2px solid #00D4FF; border-radius: 12px; padding: 15px; margin: 5px;">
+    <td align="center" style="border: 2px solid #00D4FF; border-radius: 14px; padding: 15px; margin: 5px;">
       <strong>🚀 DevOps Engineer</strong><br>
       <em>EasyShop (DEPI)</em><br>
       <small>Jan 2026 – Apr 2026</small><br>
       <span style="color: #00D4FF;">▸</span> Terraform + AWS + EKS<br>
       <span style="color: #00D4FF;">▸</span> Jenkins + ArgoCD + Helm<br>
-      <span style="color: #00D4FF;">▸</span> Observability (Prometheus/Grafana/ELK)
+      <span style="color: #00D4FF;">▸</span> Full Observability Stack
     </td>
-    <td align="center" style="border: 2px solid #A855F7; border-radius: 12px; padding: 15px; margin: 5px;">
+    <td align="center" style="border: 2px solid #A855F7; border-radius: 14px; padding: 15px; margin: 5px;">
       <strong>🛡️ Backend Developer</strong><br>
       <em>H.I.V.E. Threat Monitor</em><br>
       <small>May 2026 – Jun 2026</small><br>
       <span style="color: #A855F7;">▸</span> Node.js + WebSocket<br>
-      <span style="color: #A855F7;">▸</span> Real-time log processing<br>
-      <span style="color: #A855F7;">▸</span> React dashboard
+      <span style="color: #A855F7;">▸</span> Real-time Log Processing<br>
+      <span style="color: #A855F7;">▸</span> React Dashboard
     </td>
   </tr>
   <tr>
-    <td align="center" style="border: 2px solid #F97316; border-radius: 12px; padding: 15px; margin: 5px;">
+    <td align="center" style="border: 2px solid #F97316; border-radius: 14px; padding: 15px; margin: 5px;">
       <strong>📱 Mobile Developer</strong><br>
       <em>Real Estate App</em><br>
       <small>Jan 2025 – Aug 2025</small><br>
       <span style="color: #F97316;">▸</span> Flutter + Firebase<br>
       <span style="color: #F97316;">▸</span> Google Maps API<br>
-      <span style="color: #F97316;">▸</span> Secure payments
+      <span style="color: #F97316;">▸</span> Secure Payments
     </td>
-    <td align="center" style="border: 2px solid #22D3EE; border-radius: 12px; padding: 15px; margin: 5px;">
+    <td align="center" style="border: 2px solid #22D3EE; border-radius: 14px; padding: 15px; margin: 5px;">
       <strong>🔗 Backend Developer</strong><br>
       <em>EzdkClub</em><br>
       <small>Sep 2025 – Oct 2025</small><br>
       <span style="color: #22D3EE;">▸</span> REST APIs + Redux<br>
-      <span style="color: #22D3EE;">▸</span> JWT + protected routes<br>
-      <span style="color: #22D3EE;">▸</span> Performance optimization
+      <span style="color: #22D3EE;">▸</span> JWT + Protected Routes<br>
+      <span style="color: #22D3EE;">▸</span> Performance Optimization
     </td>
   </tr>
   <tr>
-    <td align="center" style="border: 2px solid #34D399; border-radius: 12px; padding: 15px; margin: 5px;">
+    <td align="center" style="border: 2px solid #34D399; border-radius: 14px; padding: 15px; margin: 5px;">
       <strong>📱 Mobile Dev</strong><br>
       <em>MedShare</em><br>
       <small>Jan 2024 – Aug 2024</small><br>
-      <span style="color: #34D399;">▸</span> Flutter performance<br>
-      <span style="color: #34D399;">▸</span> Postman API testing<br>
-      <span style="color: #34D399;">▸</span> Jira + version control
+      <span style="color: #34D399;">▸</span> Flutter Performance<br>
+      <span style="color: #34D399;">▸</span> Postman API Testing<br>
+      <span style="color: #34D399;">▸</span> Jira + Version Control
     </td>
-    <td align="center" style="border: 2px solid #F472B6; border-radius: 12px; padding: 15px; margin: 5px;">
+    <td align="center" style="border: 2px solid #F472B6; border-radius: 14px; padding: 15px; margin: 5px;">
       <strong>✏️ Exam Corrector</strong><br>
       <em>Borj El‑Arab Uni</em><br>
       <small>Jan 2023 – Aug 2023</small><br>
       <span style="color: #F472B6;">▸</span> C# + OpenCV + AI<br>
-      <span style="color: #F472B6;">▸</span> Automated grading<br>
-      <span style="color: #F472B6;">▸</span> 2+ years in production
+      <span style="color: #F472B6;">▸</span> Automated Grading<br>
+      <span style="color: #F472B6;">▸</span> 2+ Years in Production
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- الشهادات -->
+<!-- ===== CERTIFICATIONS & EDUCATION ===== -->
 <h2 align="center">📜 Certifications</h2>
 
 <p align="center">
@@ -182,51 +196,48 @@
   <img src="https://img.shields.io/badge/Cybersecurity_Foundations-Google-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
----
-
-<!-- التعليم -->
 <h2 align="center">🎓 Education</h2>
 
 <p align="center">
-  <strong>🏛️ Borj‑El‑Arab Technological University</strong><br>
-  Bachelor of Information Technology — <em>Networks Major</em><br>
+  <strong>🏛️ Borj‑El‑Arab Technological University</strong><br />
+  Bachelor of Information Technology — <em>Networks Major</em><br />
   <small>Sep 2022 – Expected 2026</small>
 </p>
 
 ---
 
-<!-- إنجازاتي (بدلاً من المشاريع) -->
-<h2 align="center">🏅 Achievements & Highlights</h2>
+<!-- ===== ACHIEVEMENTS (REPLACES PROJECTS) ===== -->
+<h2 align="center">🏅 Key Achievements</h2>
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" style="padding: 10px;">
-      <span style="font-size: 3em;">✅</span><br>
-      <strong>Deployed automated grading system</strong><br>
-      خدم 2000+ طالب على مدار سنتين
+    <td align="center" style="padding: 12px; background: #0D1117; border-radius: 12px; border: 1px solid #00D4FF;">
+      <span style="font-size: 2.5em;">✅</span><br />
+      <strong>Automated Grading System</strong><br />
+      Served <strong>2,000+ students</strong> over 2+ years
     </td>
-    <td align="center" style="padding: 10px;">
-      <span style="font-size: 3em;">⚡</span><br>
-      <strong>Real‑time threat monitoring</strong><br>
-      زمن استجابة أقل من 3 ثوانٍ
+    <td align="center" style="padding: 12px; background: #0D1117; border-radius: 12px; border: 1px solid #A855F7;">
+      <span style="font-size: 2.5em;">⚡</span><br />
+      <strong>Sub-3s Latency</strong><br />
+      Real-time threat monitoring & visualization
     </td>
-    <td align="center" style="padding: 10px;">
-      <span style="font-size: 3em;">☁️</span><br>
-      <strong>Infrastructure as Code</strong><br>
-      إدارة كاملة لـ AWS باستخدام Terraform
+    <td align="center" style="padding: 12px; background: #0D1117; border-radius: 12px; border: 1px solid #F97316;">
+      <span style="font-size: 2.5em;">☁️</span><br />
+      <strong>Infrastructure as Code</strong><br />
+      Full AWS provisioning with Terraform
     </td>
-    <td align="center" style="padding: 10px;">
-      <span style="font-size: 3em;">🔄</span><br>
-      <strong>CI/CD Pipeline</strong><br>
-      Jenkins + ArgoCD + Helm مع webhooks
+    <td align="center" style="padding: 12px; background: #0D1117; border-radius: 12px; border: 1px solid #34D399;">
+      <span style="font-size: 2.5em;">🔄</span><br />
+      <strong>End-to-End CI/CD</strong><br />
+      Jenkins + ArgoCD + Helm pipelines
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- ما أتعلمه حالياً -->
-<h2 align="center">🌱 Currently Learning</h2>
+<!-- ===== CURRENT FOCUS ===== -->
+<h2 align="center">🌱 Current Focus</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AWS_Advanced_Networking-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
@@ -237,7 +248,7 @@
 
 ---
 
-<!-- إحصائيات GitHub المتطورة -->
+<!-- ===== GITHUB ANALYTICS ===== -->
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
@@ -255,7 +266,7 @@
 
 ---
 
-<!-- خاتمة ووسائل التواصل -->
+<!-- ===== FOOTER ===== -->
 <h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
@@ -265,7 +276,7 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%" alt="Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%" alt="Inspirational Quote" />
 </p>
 
 <p align="center">
@@ -274,10 +285,10 @@
 
 <!-- 
 =========================================================
-    🔧 تعليمات التخصيص:
-    - استبدل روابط GitHub الشخصية (RADAHN-X) باسمك الفعلي.
-    - استبدل روابط LinkedIn و البريد الإلكتروني.
-    - يمكنك تغيير الألوان من خلال تعديل كود الـ SVG أو badges.
-    - أضف أيقونات إضافية حسب رغبتك.
+    🔧 CUSTOMIZATION NOTES:
+    - ⬇️ Replace the GIF URL in the Hero Section with your preferred "Arab Horseman Desert" GIF.
+    - Replace "RADAHN-X" with your actual GitHub username in all stat links.
+    - Double-check the LinkedIn and Email links.
+    - You can adjust the neon accent color (#00D4FF) to your favorite hex code.
 =========================================================
 -->
